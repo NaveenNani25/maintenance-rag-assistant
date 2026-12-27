@@ -17,16 +17,20 @@ load_dotenv(BASE_DIR / ".env")
 def create_llm():
     """Initialize the OpenAI language model."""
 
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = get_config("OPENAI_API_KEY")
 
-    if not api_key or api_key == "your_actual_api_key_here":
+    if not api_key:
         raise ValueError(
-            "OpenAI API key is missing. Configure it in the .env file."
+            "OpenAI API key is missing. Configure it in .env "
+            "or Streamlit Cloud secrets."
         )
 
-    model_name = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+    model_name = get_config(
+        "OPENAI_MODEL",
+        "gpt-4o-mini"
+    )
 
-    llm = ChatOpenAI(
+    return ChatOpenAI(
         model=model_name,
         temperature=0,
         api_key=api_key,
@@ -162,3 +166,17 @@ if __name__ == "__main__":
 
     print("\n========== FINAL AI ANSWER ==========")
     print(final_answer)
+
+def get_config(name, default=None):
+    """Read configuration locally or from Streamlit Cloud."""
+
+    value = os.getenv(name)
+
+    if value:
+        return value
+
+    try:
+        import streamlit as st
+        return st.secrets.get(name, default)
+    except Exception:
+        return default
