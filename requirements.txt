@@ -8,3 +8,4 @@ sentence-transformers
 python-dotenv
 langchain-openai
 langchain-huggingface
+langchain-google-genai
