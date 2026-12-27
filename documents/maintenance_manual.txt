@@ -1,0 +1,45 @@
+
+INDUSTRIAL CONVEYOR BELT MAINTENANCE MANUAL
+
+Machine: Industrial Conveyor Belt
+Document Type: Preventive Maintenance Guide
+
+1. Belt Tension Inspection
+
+Inspect conveyor belt tension regularly.
+Incorrect belt tension may cause belt slipping,
+excessive vibration and uneven movement.
+
+2. Roller Alignment
+
+Inspect the alignment of conveyor rollers.
+Misaligned rollers may cause uneven belt movement
+and unusual noise during operation.
+
+3. Belt Surface Inspection
+
+Check the belt surface for visible cracks,
+wear, tears and physical damage.
+Report significant damage for maintenance review.
+
+4. Moving Component Inspection
+
+Inspect rollers, bearings and other moving
+components for unusual vibration or noise.
+
+5. Lubrication
+
+Lubricate moving components according to
+the equipment manufacturer's instructions.
+
+6. Maintenance Schedule
+
+Follow the manufacturer's recommended
+inspection and maintenance schedule.
+Record inspection results in the maintenance log.
+
+7. Before Maintenance
+
+Stop the equipment and follow the approved
+energy isolation procedure before maintenance
+work begins.

@@ -1,0 +1,66 @@
+
+INDUSTRIAL EQUIPMENT TROUBLESHOOTING GUIDE
+
+Document Type: Equipment Troubleshooting
+
+1. Problem: Conveyor Belt Vibration
+
+Possible Causes:
+- Incorrect belt tension.
+- Misaligned conveyor rollers.
+- Worn moving components.
+
+Recommended Actions:
+- Inspect belt tension.
+- Check roller alignment.
+- Inspect moving components for wear or damage.
+
+2. Problem: Unusual Machine Noise
+
+Possible Causes:
+- Worn bearings.
+- Misaligned rollers.
+- Insufficient lubrication.
+
+Recommended Actions:
+- Stop the equipment when inspection requires
+  access to moving components.
+- Inspect bearings and rollers.
+- Check lubrication requirements.
+
+3. Problem: Motor Overheating
+
+Possible Causes:
+- Excessive mechanical load.
+- Ventilation problems.
+- Motor or electrical faults.
+
+Recommended Actions:
+- Stop the equipment if overheating presents
+  a safety risk.
+- Report the issue to qualified maintenance staff.
+- Arrange an authorized motor inspection.
+
+4. Problem: Machine Not Starting
+
+Possible Causes:
+- Power supply interruption.
+- Safety interlock activation.
+- Electrical system fault.
+
+Recommended Actions:
+- Check the reported equipment status.
+- Do not bypass safety interlocks.
+- Contact authorized electrical maintenance staff.
+
+5. Problem: Conveyor Belt Slipping
+
+Possible Causes:
+- Incorrect belt tension.
+- Worn belt surface.
+- Roller-related issues.
+
+Recommended Actions:
+- Inspect belt condition.
+- Check belt tension.
+- Examine roller alignment.

@@ -1,0 +1,48 @@
+
+INDUSTRIAL MACHINE SAFETY INSTRUCTIONS
+
+Document Type: Industrial Safety Guide
+
+1. Personal Protective Equipment
+
+Workers must use appropriate personal protective
+equipment (PPE) while working near industrial
+machines.
+
+2. Equipment Shutdown
+
+Machines must be stopped before maintenance
+or inspection work that requires access to
+moving components.
+
+3. Energy Isolation
+
+Follow the company's approved Lockout/Tagout
+(LOTO) procedure before maintenance activities.
+Verify that hazardous energy sources are isolated
+according to the authorized procedure.
+
+4. Moving Parts
+
+Never touch rotating rollers, belts or other
+moving machine components while equipment
+is operating.
+
+5. Electrical Safety
+
+Electrical inspection and repair must be
+performed only by authorized and qualified
+personnel.
+
+6. Emergency Situations
+
+Stop work and follow the site's emergency
+response procedure if unusual smoke, burning
+smell, sparks or other hazardous conditions
+are detected.
+
+7. Reporting
+
+Report damaged machine components, unsafe
+conditions and equipment abnormalities to
+the responsible maintenance supervisor.
